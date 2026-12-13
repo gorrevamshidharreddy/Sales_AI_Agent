@@ -52,7 +52,7 @@ infinitology-sales-agent/
 │   │   ├── test_sales.py          # Calculation & Demo agent citation tests
 │   │   ├── test_edge_cases.py     # Missing dates, unassigned, conflicts, boundaries, prompt injection
 │   │   └── test_approval.py       # Approval & rejection state-preservation tests
-│   ├── .env.example
+│   ├── .env
 │   └── requirements.txt
 ├── frontend/
 │   ├── src/
